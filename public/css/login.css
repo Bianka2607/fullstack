@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFAEA;
+    min-height: 100vh;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background-color: #FFFAEA;
+}
+
+.login-card {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 460px;
+    padding: 50px 45px;
+    border-radius: 22px;
+    border: 1px solid #F4E8C9;
+    box-shadow: 0 8px 30px rgba(75, 0, 12, 0.12);
+    text-align: center;
+}
+
+.login-icon {
+    width: 70px;
+    height: 70px;
+    background-color: #F9E9E9;
+    color: #65000B;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    margin: 0 auto 22px;
+}
+
+.login-card h1 {
+    color: #65000B;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.login-card form {
+    text-align: left;
+}
+
+.login-card label {
+    display: block;
+    color: #65000B;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #E8DDBF;
+    border-radius: 9px;
+    margin-bottom: 22px;
+    font-size: 14px;
+    outline: none;
+    background-color: #FFFEFA;
+}
+
+.login-card input:focus {
+    border: 2px solid #65000B;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background-color: #65000B;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    background-color: #420008;
+}
+
+#mensagem {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.cadastro {
+    margin-top: 25px;
+    color: #777777;
+    font-size: 14px;
+}
+
+.cadastro a {
+    color: #65000B;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cadastro a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 35px 25px;
+    }
+
+    .login-card h1 {
+        font-size: 26px;
+    }
+}
